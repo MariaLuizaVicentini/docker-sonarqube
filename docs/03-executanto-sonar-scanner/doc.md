@@ -13,10 +13,12 @@ Depois execute:
 docker container run --rm \
   --network=host \
   -e SONAR_HOST_URL=http://localhost:9000 \
+  -e SONAR_SCANNER_OPTS="-Xmx512m" \
   -v "$(pwd):/usr/src" \
   sonarsource/sonar-scanner-cli \
-  -Dsonar.projectKey=conversao \
-  -Dsonar.sources=. \
+  -Dsonar.projectKey=SEU_PROJECT_KEY \
+  -Dsonar.sources=src/utils/inboxTourNavigation.ts \
+  -Dsonar.exclusions=**/node_modules/**,**/dist/**,**/widget/**,**/widget-leadone/** \
   -Dsonar.host.url=http://localhost:9000 \
   -Dsonar.login=SEU_TOKEN
 ```
@@ -51,6 +53,8 @@ docker container run --rm \
 `.login=seu_token`
 - Informa o token utilizado para autenticar a análise.
 
+`Dsonar.inclusions=src/utils/inboxTourNavigation.ts`
+- Informa qual arquivo especifico deve gerar o relatorio. 
 ---
 
 # Resultado
