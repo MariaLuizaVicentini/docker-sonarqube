@@ -1,6 +1,6 @@
 # Docker Sonarqube
 
-O objetivo é criar um ambiente com SonarQube e PostgreSQL para uso em qualquer ambiente que tenha o Docker. O projeto foi criado com base no vídeo [“Instalando e Configurando o SonarQube com Docker Compose”](https://www.youtube.com/watch?v=HSFHgti6nXg) no meu canal no YouTube.
+O objetivo é criar um ambiente com SonarQube e PostgreSQL para uso em qualquer ambiente que tenha o Docker. O projeto foi criado com base no vídeo [“Instalando e Configurando o SonarQube com Docker Compose”](https://www.youtube.com/watch?v=HSFHgti6nXg) no canal no YouTube.
 
 ## Serviços criados
 
